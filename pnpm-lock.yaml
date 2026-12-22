@@ -410,8 +410,8 @@ importers:
   .:
     devDependencies:
       '@atlaskit/pragmatic-drag-and-drop-unit-testing':
-        specifier: 2.1.0
-        version: 2.1.0
+        specifier: 2.1.1
+        version: 2.1.1
       '@babel/core':
         specifier: 'catalog:'
         version: 8.1.8
@@ -1954,8 +1954,8 @@ importers:
         specifier: 'catalog:'
         version: 4.0.1
       '@atlaskit/pragmatic-drag-and-drop-auto-scroll':
-        specifier: ^3.2.1
-        version: 3.2.1
+        specifier: ^3.2.2
+        version: 3.2.2
       '@babel/runtime':
         specifier: 'catalog:'
         version: 8.1.5
@@ -2813,11 +2813,11 @@ packages:
     resolution: {integrity: sha512-eawXILfbWNAsTFelUkVknL8kWkVvtfEzBGYZHzwZ+l2DuYF/BS16e68AxfHaMVmJOa6yWG2lIy6DU1FO8mKjLg==}
     engines: {node: '>=22.0.0'}
 
-  '@atlaskit/pragmatic-drag-and-drop-auto-scroll@3.2.1':
-    resolution: {integrity: sha512-2fhWAG48EjPoKhoHLG6RcT3/VaCzYEbRb6BtA/Vcfx4FrL0P1KrEgBJ6OAwB0X8MOV6UH22YgjFFHjv8fQD9rA==}
+  '@atlaskit/pragmatic-drag-and-drop-auto-scroll@3.2.2':
+    resolution: {integrity: sha512-kzj0O/AOtHinvRmaPVCTArJh+tUcKjqINVzq+8YgPQjWcOZnKlp1eL9aTG/OUMCOo6s7YFHwZNkF2Hp6OGenHg==}
 
-  '@atlaskit/pragmatic-drag-and-drop-unit-testing@2.1.0':
-    resolution: {integrity: sha512-wgJ6NI5trVtZhtBep9sOBqRbNBdnjFrOc30bWJWitZuZe+H31UB21w2ry1UthpHdFeIesu3Arev8tU3GqDFa3g==}
+  '@atlaskit/pragmatic-drag-and-drop-unit-testing@2.1.1':
+    resolution: {integrity: sha512-hzcfuzmC+VvUWIzpTQncGGn+bJoWYUAqIBIPdgoKhcz3iEKjEoNBJcETgLEtQw6OuS1boDWnoVsv24GjYtzfAA==}
 
   '@atlaskit/pragmatic-drag-and-drop@4.0.1':
     resolution: {integrity: sha512-vDy5GW9XvwE8ponhrGFMgDb1DmsiHlbspmpE9B38uIIrhZ8YKVy6IvwKYgdDNnm8Sh4pMwdTIvBZT0lu0MC3JQ==}
@@ -12304,12 +12304,12 @@ snapshots:
 
   '@argos-ci/util@5.1.0': {}
 
-  '@atlaskit/pragmatic-drag-and-drop-auto-scroll@3.2.1':
+  '@atlaskit/pragmatic-drag-and-drop-auto-scroll@3.2.2':
     dependencies:
       '@atlaskit/pragmatic-drag-and-drop': 4.0.1
       '@babel/runtime': 7.29.17
 
-  '@atlaskit/pragmatic-drag-and-drop-unit-testing@2.1.0':
+  '@atlaskit/pragmatic-drag-and-drop-unit-testing@2.1.1':
     dependencies:
       '@babel/runtime': 7.29.17
 
